@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Fusion TD Demo</title>
+</head>
+<style>
+    .knowledge{
+        border: 0;
+        background-color: white;
+        text-align: left;
+        border-color: rgb(221, 221, 221);
+    }
+    .navbar {
+        background-color: #363636;
+        border-bottom: 1px solid #cccaca;
+        padding: 10px 0;
+    }
+    .navbar ul :hover{
+        background-color: #575757;
+    }
+    .navbar ul {
+        list-style: none;
+        padding: 0;
+        margin: 5px;
+        display: flex;
+    }
+    .navbar li {
+        margin-right: 20px;
+    }
+    .navbar a {
+        text-decoration: none;
+        color: #ffffff;
+    }
+    .navbar a:hover {
+        text-decoration: underline;
+    }
+
+</style>
+<script>
+    function touched1(){
+        var el = document.getElementById("knowledge1");
+        if (el) el.style.backgroundColor = "#dedede";
+    }
+    function gone1(){
+        var el = document.getElementById("knowledge1");
+        if (el) el.style.backgroundColor = "white";
+    }
+
+    function touched2(){
+        var el = document.getElementById("knowledge2");
+        if (el) el.style.backgroundColor = "#dedede";
+    }
+    function gone2(){
+        var el = document.getElementById("knowledge2");
+        if (el) el.style.backgroundColor = "white";
+    }
+
+    function touched3(){
+        var el = document.getElementById("knowledge3");
+        if (el) el.style.backgroundColor = "#dedede";
+    }
+    function gone3(){
+        var el = document.getElementById("knowledge3");
+        if (el) el.style.backgroundColor = "white";
+    }
+
+    function touched4(){
+        var el = document.getElementById("knowledge4");
+        if (el) el.style.backgroundColor = "#dedede";
+    }
+    function gone4(){
+        var el = document.getElementById("knowledge4");
+        if (el) el.style.backgroundColor = "white";
+    }
+</script>
+<body >
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Studio Home</a></li>
+            <li><a href="project1.html">Restaurant Fusion TD Demo</a></li>
+        </ul>
+    </nav>
+
+
+
+    <div style="display: flex; position: relative;">
+        <h1 style="margin-left: 70px; color: #444444; font-size: 50px; font-family: 'Arial', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Restaurant Fusion <br>Tower Defense<br>Demo</h1>
+        <img src="GameCover2.png" alt="Papuarika Studio" style="margin-left: 100px; height: 500px;">
+        <div style="position: absolute; margin-top: 120px; margin-left: 330px; display: flex;">
+            <input type="button" id="knowledge1" class="knowledge" value="Factsheet" style="position: relative; border: 0; background-color: white; margin-left: -230px; width: 300px;height: 30px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 20px; margin-top: 100px; text-align: left;" onmouseenter="touched1()" onmouseleave="gone1()" onclick="location.href='#place'">
+            <input type="button" id="knowledge3" class="knowledge" value="Images" style="position: relative; border: 0; background-color: white; margin-left: -300px; width: 300px; height: 30px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 20px; text-align: left; margin-top: 200px;" onmouseenter="touched3()" onmouseleave="gone3()" onclick="location.href='#images'">
+            <input type="button" id="knowledge2" class="knowledge" value="Video" style="position: relative; border: 0; background-color: white; margin-left: -300px; width: 300px; height: 30px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 20px; text-align: left; margin-top: 150px;" onmouseenter="touched2()" onmouseleave="gone2()" onclick="location.href='#video'">
+            <input type="button" id="knowledge4" class="knowledge" value="Logo" style="position: relative; border: 0; background-color: white; margin-left: -300px; width: 300px; height: 30px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 20px; text-align: left; margin-top: 250px;" onmouseenter="touched4()" onmouseleave="gone4()" onclick="location.href='#logo'">
+        </div>
+        <aside style="margin-left: -900px; margin-top: 510px; font-size: 30px;">
+            <h3 id="place" style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0 0 10px 0; font-size: 40px;">Factsheet</h3>
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <h4 style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0;">Developer:</h4>
+                </div>
+                <div>
+                    <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;">Papuarika Studio</p>
+                </div>
+                <div style="display: flex; align-items: center; gap: 20px; margin-top: 30px;">
+                    <h4 style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0;">Demo Release:</h4>
+                </div>
+                <div>
+                    <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;">December 29, 2025</p>
+                </div>
+                <div style="display: flex; gap: 40px; margin-top: 30px; align-items: flex-start;">
+                    <div style="display: flex; flex-direction: column; gap: 0;">
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <h4 style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0;">Status:</h4>
+                        </div>
+                        <div>
+                            <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;">Demo</p>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <h4 style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0;">Full game Release:</h4>
+                        </div>
+                        <div>
+                            <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;">in development</p>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <h4 style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0;">Planned Price:</h4>
+                        </div>
+                        <div>
+                            <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;">Not yet decided</p>
+                        </div>
+
+                        
+                    </div>
+
+                    <div style="display: flex; flex-direction: column; gap: 0; max-width: 500px; margin-top: -280px;">
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <h3 class="section-title" style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0 0 10px 0; font-size: 40px;">Description</h3>
+                        </div>
+                        <div>
+                            <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;">Restaurant Fusion TD Demo is a fast-paced tower defense game with a tasty twist, make delicious towers, fuse them together to serve your hungry wave of customers! Don't let them  reach the end of the road! try different food combinations and build the strongest setup possible!</p>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <h3 class="section-title" style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0 0 10px 0; font-size: 40px; margin-top: 30px;">Project</h3>
+                        </div>
+                        <div>
+                            <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;"><a href="https://papuarikastudio.itch.io/restaurantfusiontowertddemo">Restaurant Fusion TD Demo</a></p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        <hr style="border:0;height:4px;background:#444;border-radius:4px;box-shadow:0 2px 0 rgba(0,0,0,0.2); "> <!--margin:30px 0;width:100%;-->
+                <div>
+                    <h3 id="video" style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0 0 10px 0; font-size: 40px;">Videos</h3>
+                </div>
+               <!-- <div style="display: flex; flex-direction: column; gap: 10px;"> -->
+                <!-- <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0 0 10px 0; font-size: 40px;"></p> -->
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <iframe width="900" height="500" src="https://www.youtube.com/embed/0lWUqzIYVLM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border:0;"></iframe>
+                </div>
+        <hr style="border:0;height:4px;background:#444;border-radius:4px;box-shadow:0 2px 0 rgba(0,0,0,0.2); "> <!--margin:30px 0;width:100%;-->
+                <div>
+                    <h3 id="images" style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0 0 10px 0; font-size: 40px;">Images</h3>
+                </div>
+                <div style="background-color:#ebf7fd; border-color: #b2cedd; border-width: 1px; border-style: solid; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 20px;">
+                    <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;"><a href="Restaurant PNGs.rar">Download All Images as .zip</a></p>
+                </div>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <img src="image-Photoroom (2).png" alt="Image 1" style="width: 50%; max-width: 400px; border-radius: 8px;">
+                    <img src="image-Photoroom (5).png" alt="Image 2" style="width: 50%; max-width: 400px; border-radius: 8px;">
+                </div>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <img src="image-Photoroom (6).png" alt="Image 3" style="width: 50%; max-width: 400px; border-radius: 8px;">
+                    <img src="doit1-Photoroom.png" alt="Image 4" style="width: 50%; max-width: 400px; border-radius: 8px;">
+                </div>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <img src="thebackground.png" alt="Image 3" style="width: 50%; max-width: 400px; border-radius: 8px;">
+                    <!--<img src="doit1-Photoroom.png" alt="Image 4" style="width: 50%; max-width: 400px; border-radius: 8px;">-->
+                </div>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    
+                </div>
+        <hr style="border:0;height:4px;background:#444;border-radius:4px;box-shadow:0 2px 0 rgba(0,0,0,0.2); "> <!--margin:30px 0;width:100%;-->
+                <div>
+                    <h3 id="logo" style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0 0 10px 0; font-size: 40px;">Logo & Icon</h3>
+                </div>
+                <div style="background-color:#ebf7fd; border-color: #b2cedd; border-width: 1px; border-style: solid; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 20px;">
+                    <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;"><a href="Logo PNG.rar">Download Logo as .zip</a></p>
+                </div>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <img src="Papuarika-back.png" alt="Image 5" style="width: 50%; max-width: 400px; border-radius: 8px;">
+                </div>
+        <hr style="border:0;height:4px;background:#444;border-radius:4px;box-shadow:0 2px 0 rgba(0,0,0,0.2); "> <!--margin:30px 0;width:100%;-->
+                <div>
+                    <h3 id="place" style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; font-weight: bold; margin: 0 0 10px 0; font-size: 40px;">Additional Links</h3>
+                </div>
+                <div>
+                    <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;">Itch.io: <a href="https://papuarikastudio.itch.io/">https://papuarikastudio.itch.io/</a></p>
+                    <p style="color: #444444; font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif; margin: 0; font-size: 25px;">Youtube Channel: <a href="https://www.youtube.com/@PapuarikaStudio">https://www.youtube.com/channel/UCXYZ</a></p>
+                </div>
+        <hr style="border:0;height:4px;background:#444;border-radius:4px;box-shadow:0 2px 0 rgba(0,0,0,0.2); "> <!--margin:30px 0;width:100%;-->        
+        </aside>
+
+    </div>
+   
+</body>
+</html>
